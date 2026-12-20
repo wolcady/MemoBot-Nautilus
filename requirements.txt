@@ -1,1 +1,3 @@
 nautilus_trader==1.231.0
+# Legacy Cython wrangler requires writable arrays; pandas 3 enforces CoW.
+pandas==2.3.3
