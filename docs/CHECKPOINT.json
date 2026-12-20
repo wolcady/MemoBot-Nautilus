@@ -1,10 +1,11 @@
 {
   "phase": "ENV",
-  "task": "NT-ENV-001",
-  "status": "IN_PROGRESS",
-  "completed": 0,
+  "task": "NT-ENV-002",
+  "status": "READY",
+  "completed": 1,
   "total": 24,
   "paper_only": true,
-  "notion_sync": "PENDING",
-  "local_environment": "PENDING"
+  "notion_sync": "NOT_APPLICABLE",
+  "local_environment": "DEFERRED_TO_CMP",
+  "local_hardware_validation": "DEFERRED_TO_CMP"
 }
