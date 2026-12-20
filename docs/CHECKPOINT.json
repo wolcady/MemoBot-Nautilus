@@ -1,16 +1,19 @@
 {
-  "phase": "ENV",
-  "task": "NT-ENV-004",
-  "status": "AWAITING_CI",
-  "completed": 3,
+  "phase": "DAT",
+  "task": "NT-DAT-001",
+  "status": "READY",
+  "completed": 4,
   "total": 24,
+  "completed_phases": 1,
+  "total_phases": 6,
   "paper_only": true,
   "notion_sync": "NOT_APPLICABLE",
   "local_environment": "DEFERRED_TO_CMP",
   "version": "1.231.0",
+  "pandas": "2.3.3",
   "last_ci": {
-    "run_id": 50685616713,
+    "run_id": 50686239354,
     "conclusion": "success",
-    "head": "9463bcb3a3da1a802a02e02c28356ca0709b5c54"
+    "head": "86ddcb3f450446871c9ab0a7d898d530e8a0590b"
   }
 }

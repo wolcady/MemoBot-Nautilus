@@ -1,0 +1,2 @@
+# DAT start
+Read AGENTS.md, MASTER_PLAN.md, CHECKPOINT.json, ENV-CLOSE.md, ENV-004-RESULT.json and RISK_REGISTER.md. Start NT-DAT-001: Binance Futures public REST and WebSocket data, no credentials or orders. Verify endpoints and bounded CI probes, account for regional restrictions; no repeated ENV tests. Subsequent tasks historical data, order book, integrity/latency. Zero paid services; local deferred.

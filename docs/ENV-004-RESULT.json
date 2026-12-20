@@ -1,0 +1,10 @@
+{
+  "run_id": 50686239354,
+  "head": "86ddcb3f450446871c9ab0a7d898d530e8a0590b",
+  "synthetic": true,
+  "market": "spot simulation",
+  "bars": 300,
+  "fills": 13,
+  "account_rows": 28,
+  "position_rows": 7
+}
