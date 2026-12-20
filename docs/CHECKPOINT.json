@@ -1,0 +1,10 @@
+{
+  "phase": "ENV",
+  "task": "NT-ENV-001",
+  "status": "IN_PROGRESS",
+  "completed": 0,
+  "total": 24,
+  "paper_only": true,
+  "notion_sync": "PENDING",
+  "local_environment": "PENDING"
+}
