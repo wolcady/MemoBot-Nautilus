@@ -1,16 +1,16 @@
 {
   "phase": "ENV",
-  "task": "NT-ENV-003",
-  "status": "AWAITING_CI",
-  "completed": 2,
+  "task": "NT-ENV-004",
+  "status": "READY",
+  "completed": 3,
   "total": 24,
   "paper_only": true,
   "notion_sync": "NOT_APPLICABLE",
   "local_environment": "DEFERRED_TO_CMP",
   "version": "1.231.0",
   "last_ci": {
-    "run_id": 50684967630,
+    "run_id": 50685616713,
     "conclusion": "success",
-    "head": "f010dfe415a6940e4cef7a8c1c31d0000a69e53e"
+    "head": "9463bcb3a3da1a802a02e02c28356ca0709b5c54"
   }
 }
