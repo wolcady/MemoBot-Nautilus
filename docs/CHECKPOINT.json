@@ -1,7 +1,7 @@
 {
   "phase": "ENV",
   "task": "NT-ENV-003",
-  "status": "READY",
+  "status": "AWAITING_CI",
   "completed": 2,
   "total": 24,
   "paper_only": true,
