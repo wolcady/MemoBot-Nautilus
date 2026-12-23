@@ -1,7 +1,7 @@
 {
   "phase": "DAT",
   "task": "NT-DAT-001",
-  "status": "READY",
+  "status": "AWAITING_CI",
   "completed": 4,
   "total": 24,
   "completed_phases": 1,
@@ -15,5 +15,6 @@
     "run_id": 50686239354,
     "conclusion": "success",
     "head": "86ddcb3f450446871c9ab0a7d898d530e8a0590b"
-  }
+  },
+  "pending_workflow": "dat001.yml"
 }
